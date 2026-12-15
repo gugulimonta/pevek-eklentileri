@@ -1,5 +1,109 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziizle.you&sz=128",
+        "fileHash": "sha256-5c86dd30c6673ddb7bb0f598b990d0edf85bd06dddd4150ffc69c0e2fd3c35a2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/gugulimonta/pevek-eklentileri",
+        "fileSize": 132692,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "gugulimonta"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "DiziizleNet",
+        "description": "Diziizle.net (diziizle.you) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/gugulimonta/pevek-eklentileri/builds/DiziizleNet.cs3",
+        "name": "DiziizleNet"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmizlemodu.com&sz=128",
+        "fileHash": "sha256-9e3859521c68a138ad540de9a5fb82356ab06def43811b5f6b815fe47ae6f847",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/gugulimonta/pevek-eklentileri",
+        "fileSize": 132699,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "gugulimonta"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FilmIzleModu",
+        "description": "Film \u0130zle Modu (filmizlemodu.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/gugulimonta/pevek-eklentileri/builds/FilmIzleModu.cs3",
+        "name": "FilmIzleModu"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=fullfilmizlede.com&sz=128",
+        "fileHash": "sha256-afd9532e310dd962787d7eb3a826c734e70725cb313dd2e773941f08758310d4",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/gugulimonta/pevek-eklentileri",
+        "fileSize": 132909,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "gugulimonta"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Fullfilmizle",
+        "description": "Fullfilmizle (fullfilmizlede.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/gugulimonta/pevek-eklentileri/builds/Fullfilmizle.cs3",
+        "name": "Fullfilmizle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-6a9964806b2ef0418d92cc60c030e8306a2c767b757cdd60e52cbbe4096b39df",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/gugulimonta/pevek-eklentileri",
+        "fileSize": 132269,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "gugulimonta"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Hdfilmcehennemi",
+        "description": "Hdfilmcehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/gugulimonta/pevek-eklentileri/builds/Hdfilmcehennemi.cs3",
+        "name": "Hdfilmcehennemi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.eu&sz=128",
+        "fileHash": "sha256-832281739b99e2001a379737edb9a8a5b5133d81d16439d58054bdceef5cdb58",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/gugulimonta/pevek-eklentileri",
+        "fileSize": 132951,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "gugulimonta"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "JetFilmizle",
+        "description": "JetFilmizle (jetfilmizle.eu) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/gugulimonta/pevek-eklentileri/builds/JetFilmizle.cs3",
+        "name": "JetFilmizle"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=128",
         "fileHash": "sha256-cb233372d243b399aee6c9f6c3d83946b1b2e5ceaa45bbfd98a022ef654aa2aa",
         "apiVersion": 1,

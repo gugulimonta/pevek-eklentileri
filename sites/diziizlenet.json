@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "id": "diziizlenet",
+  "name": "Diziizle.net",
+  "mainUrl": "https://www.diziizle.you",
+  "lang": "tr",
+  "types": ["TvSeries"],
+  "iconUrl": "",
+  "version": 1,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/?ara={query}",
+    "method": "GET",
+    "body": null,
+    "item": "li.film.film-dizi",
+    "title": "a@title || img@alt || a@text",
+    "href": "a@href",
+    "poster": "img@src",
+    "year": null,
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/",
+      "item": "li.line"
+    },
+    {
+      "name": "Aktif Diziler",
+      "url": "{mainUrl}/aktif-diziler/",
+      "item": "li.film.film-dizi"
+    },
+    {
+      "name": "Son Eklenen Diziler",
+      "url": "{mainUrl}/son-eklenen-diziler/",
+      "item": "li.film"
+    },
+    {
+      "name": "Tüm Diziler",
+      "url": "{mainUrl}/diziler/",
+      "item": "li.film.film-dizi"
+    },
+    {
+      "name": "Nostaljik Diziler",
+      "url": "{mainUrl}/nostaljik-diziler/",
+      "item": "li.film"
+    },
+    {
+      "name": "Macera",
+      "url": "{mainUrl}/macera/",
+      "item": "li.film.film-dizi"
+    },
+    {
+      "name": "Komedi",
+      "url": "{mainUrl}/komedi/",
+      "item": "li.film.film-dizi"
+    },
+    {
+      "name": "Duygusal",
+      "url": "{mainUrl}/duygusal/",
+      "item": "li.film.film-dizi"
+    },
+    {
+      "name": "Tarihi",
+      "url": "{mainUrl}/tarihi/",
+      "item": "li.film.film-dizi"
+    }
+  ],
+  "load": {
+    "title": "h1@text || meta[property=og:title]@content || title@text",
+    "poster": "meta[property=og:image]@content",
+    "plot": "meta[property=og:description]@content || meta[name=description]@content",
+    "year": "time@text~~((?:19|20)\\d{2})",
+    "tags": null,
+    "episodes": {
+      "item": "ol.bl-liste li.bl-satir",
+      "href": "a@href",
+      "name": "a@text || @text",
+      "season": null,
+      "episode": null,
+      "seasonPages": null,
+      "poster": null,
+      "plot": null
+    },
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "recommendations": null
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [],
+    "ajax": []
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": null
+}

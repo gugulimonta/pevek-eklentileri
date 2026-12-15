@@ -1,1 +1,23 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=128",
+        "fileHash": "sha256-cb233372d243b399aee6c9f6c3d83946b1b2e5ceaa45bbfd98a022ef654aa2aa",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/gugulimonta/pevek-eklentileri",
+        "fileSize": 132442,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "gugulimonta"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12003,
+        "internalName": "KultFilmler",
+        "description": "K\u00fclt Filmler (kultfilmler.net) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/gugulimonta/pevek-eklentileri/builds/KultFilmler.cs3",
+        "name": "KultFilmler"
+    }
+]

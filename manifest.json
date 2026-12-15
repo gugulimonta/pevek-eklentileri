@@ -5,6 +5,115 @@
   "author": "gugulimonta",
   "scrapers": [
     {
+      "id": "diziizlenet",
+      "name": "Diziizle.net",
+      "description": "diziizle.you — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/diziizlenet.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=diziizle.you&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmizlemodu",
+      "name": "Film İzle Modu",
+      "description": "filmizlemodu.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmizlemodu.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmizlemodu.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "fullfilmizle",
+      "name": "Fullfilmizle",
+      "description": "fullfilmizlede.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/fullfilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=fullfilmizlede.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "hdfilmcehennemi",
+      "name": "Hdfilmcehennemi",
+      "description": "hdfilmcehennemi.nl — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmcehennemi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "jetfilmizle",
+      "name": "JetFilmizle",
+      "description": "jetfilmizle.eu — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/jetfilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=jetfilmizle.eu&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "kultfilmler",
       "name": "Kült Filmler",
       "description": "kultfilmler.net — Pêvek ile üretildi",

@@ -1,11 +1,16 @@
 {
-  "builtAt": "2026-12-15T02:39:38.426Z",
+  "builtAt": "2026-12-15T03:16:47.953Z",
   "repo": "gugulimonta/pevek-eklentileri",
-  "sites": 1,
+  "sites": 6,
   "bundles": 0,
   "cloudstreamModules": [
+    "DiziizleNet",
+    "FilmIzleModu",
+    "Fullfilmizle",
+    "Hdfilmcehennemi",
+    "JetFilmizle",
     "KultFilmler"
   ],
-  "nuvioProviders": 1,
+  "nuvioProviders": 6,
   "errors": []
 }
